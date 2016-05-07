@@ -14,11 +14,11 @@ So, I fired up my VMware Windows 10 VM and opened up Notepad and typed some text
 
 # Process Overview
 So, this is the plan:
-1. Dump the process memory with `memdump`.
-1. Locate the text in the undo buffer.
-1. Translate the offset of the text in the dump file into a virtual address.
-1. Search the dump file for the virtual address (remembering it's little-endian).
-1. Calculate the start of the window object based on the position of the undo buffer in the structure.
+ 1. Dump the process memory with `memdump`.
+ 1. Locate the text in the undo buffer.
+ 1. Translate the offset of the text in the dump file into a virtual address.
+ 1. Search the dump file for the virtual address (remembering it's little-endian).
+ 1. Calculate the start of the window object based on the position of the undo buffer in the structure.
 
 # Let's Go!
 ## 1. Dump the process memory with `memdump`.
