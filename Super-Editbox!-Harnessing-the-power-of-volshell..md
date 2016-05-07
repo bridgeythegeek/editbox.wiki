@@ -69,7 +69,7 @@ fe80de94  00000000 00000000 00000008 002d45e8
 fe80dea4  00000000 0001000d 0c000018 fe818228
 --SNIP--
 ```
-Import my new plugin
+That `002d45e8` looks like a good target. Time to import my new plugin...
 ```
 >>> import volatility.plugins.editbox as editbox
 ```
