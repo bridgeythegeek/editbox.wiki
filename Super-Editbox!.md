@@ -4,7 +4,7 @@ Editbox works by iterating the windows objects and looking for the `!Edit` atom 
 # Transcript
 [[images/20160503204754_VistaSP1x86.png]]
 ```
-python vol.py --profile VistaSP1x86 -f VistaSP1x86*.vmem windows
+vol.py --profile VistaSP1x86 -f VistaSP1x86*.vmem windows
 ```
 ```
 --SNIP--
@@ -22,7 +22,7 @@ Window procedure: 0x751f01c6
 ```
 What the freak is `ConsoleProgramHandle`??? But SuperClass of Edit! Bring on the volshell.
 ```
-python vol.py --plugins ../bridgeythegeek/editbox/ --profile VistaSP1x86 -f VistaSP1x86*.vmem volshell
+vol.py --plugins editbox/ --profile VistaSP1x86 -f VistaSP1x86*.vmem volshell
 Volatility Foundation Volatility Framework 2.5
 Current context: System @ 0x831528a0, pid=4, ppid=0 DTB=0x122000
 Welcome to volshell! Current memory image is:
