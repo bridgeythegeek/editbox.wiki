@@ -20,7 +20,7 @@ ExStyle Flags: WS_EX_CLIENTEDGE,WS_EX_LTRREADING,WS_EX_RIGHTSCROLLBAR,WS_EX_LEFT
 Window procedure: 0x751f01c6
 --SNIP--
 ```
-What the freak is `ConsoleProgramHandle`??? But SuperClass of Edit! Bring on the volshell.
+What the freak is `ConsoleProgramHandle`??? But SuperClass of `Edit!` Bring on the volshell.
 ```
 vol.py --plugins editbox/ --profile VistaSP1x86 -f VistaSP1x86*.vmem volshell
 Volatility Foundation Volatility Framework 2.5
@@ -57,7 +57,7 @@ fe817f98  fe80ddf0
 0x8c  : cbwndExtra                     -25121848
 0x98  : dwUserData                     590163
 ```
-Quick check, match "Window procedure: 0x751f01c6"
+Quick check, match "Window procedure: 0x751f01c6" (from the `windows` plugin output)
 ```
 >>> hex(1964966342)
 '0x751f01c6'
@@ -69,7 +69,9 @@ fe80de94  00000000 00000000 00000008 002d45e8
 fe80dea4  00000000 0001000d 0c000018 fe818228
 --SNIP--
 ```
-That `002d45e8` looks like a good target. Time to import my new plugin...
+That `002d45e8` looks like a good target*. Time to import my new plugin...
+
+(* Yeah. Erm, can't really say why that looks like a good target. It's just experience I'm afraid.)
 ```
 >>> import volatility.plugins.editbox as editbox
 ```
