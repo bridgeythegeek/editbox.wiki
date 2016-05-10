@@ -10,7 +10,7 @@ I decided to start with Windows 10 because if the structure in Windows 10 is the
 
 So, I fired up my VMware Windows 10 VM and opened up Notepad and typed some text in. I typed the term "CUT!" and cut it from the control - this puts it in the control's undo buffer.
 
-[[images/20160507212043_Win10x64.png]]
+[[images/20160510130200_Win10x64.png]]
 
 # Process Overview
 So, this is the plan:
